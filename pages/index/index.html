@@ -1,0 +1,38 @@
+<view class="container">
+  <view class="hello-section">
+    <text class="title">{{greeting}}</text>
+    <text class="subtitle">Running on Quark Glasses</text>
+  </view>
+
+  <view class="info-section" if="{{deviceInfo}}">
+    <text class="info-title">Device Info</text>
+    <view class="info-row">
+      <text class="label">Platform:</text>
+      <text class="value">{{deviceInfo.platform}}</text>
+    </view>
+    <view class="info-row">
+      <text class="label">Model:</text>
+      <text class="value">{{deviceInfo.model}}</text>
+    </view>
+    <view class="info-row">
+      <text class="label">System:</text>
+      <text class="value">{{deviceInfo.system}}</text>
+    </view>
+    <view class="info-row">
+      <text class="label">Quark Ver:</text>
+      <text class="value">{{deviceInfo.version}}</text>
+    </view>
+    <view class="info-row">
+      <text class="label">SDK:</text>
+      <text class="value">{{deviceInfo.sdkVersion}}</text>
+    </view>
+    <view class="info-row">
+      <text class="label">Screen:</text>
+      <text class="value">{{deviceInfo.screenWidth}} x {{deviceInfo.screenHeight}}</text>
+    </view>
+    <view class="info-row">
+      <text class="label">Env:</text>
+      <text class="value">{{deviceInfo.env}}</text>
+    </view>
+  </view>
+</view>
