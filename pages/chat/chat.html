@@ -1,0 +1,43 @@
+<view class="chat-container">
+  <!-- Messages area -->
+  <scroll-view class="messages-area" scroll-y scroll-into-view="{{scrollToId}}" scroll-with-animation>
+    <view class="messages-list">
+      <block for="{{messages}}">
+        <view class="message-row {{item.role === 'user' ? 'message-user' : 'message-ai'}}" id="msg-{{item.id}}">
+          <view class="bubble {{item.role === 'user' ? 'bubble-user' : 'bubble-ai'}}">
+            <text class="bubble-text">{{item.content}}</text>
+          </view>
+        </view>
+      </block>
+
+      <!-- Thinking indicator -->
+      <view class="message-row message-ai" if="{{isThinking}}">
+        <view class="bubble bubble-ai bubble-thinking">
+          <text class="bubble-text thinking-dots">正在思考...</text>
+        </view>
+      </view>
+    </view>
+  </scroll-view>
+
+  <!-- Connection status -->
+  <view class="status-bar" if="{{!connected}}">
+    <text class="status-text">无法连接服务器，请检查网络</text>
+  </view>
+
+  <!-- Input area -->
+  <view class="input-area">
+    <input
+      class="input-box"
+      type="text"
+      placeholder="输入消息..."
+      placeholder-style="color: #666666"
+      value="{{inputText}}"
+      onInput="onInput"
+      onConfirm="onSend"
+      disabled="{{isThinking}}"
+    />
+    <view class="send-btn {{inputText && !isThinking ? 'send-btn-active' : ''}}" onTap="onSend">
+      <text class="send-btn-text">发送</text>
+    </view>
+  </view>
+</view>

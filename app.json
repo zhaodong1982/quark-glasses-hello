@@ -1,8 +1,11 @@
 {
   "pages": [
+    "pages/chat/chat",
     "pages/index/index"
   ],
   "window": {
-    "defaultTitle": "Hello Glasses"
+    "defaultTitle": "AI 助手",
+    "backgroundColor": "#0a0a0a",
+    "backgroundTextStyle": "dark"
   }
 }

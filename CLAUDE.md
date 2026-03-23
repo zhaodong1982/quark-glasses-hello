@@ -21,7 +21,7 @@
 
 - [x] Hello World 小程序
 - [x] API 文档抓取整理
-- [ ] Phase 1: 后端服务（Claude API 代理 + SSE）
-- [ ] Phase 2: 眼镜端对话 UI
+- [x] Phase 1: 后端服务（Claude API 代理 + SSE）
+- [x] Phase 2: 眼镜端对话 UI
 - [ ] Phase 3: 语音交互
 - [ ] Phase 4: 增强功能
